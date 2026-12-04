@@ -1,5 +1,5 @@
 # 💫 About Me:
-CSE & AI Student | ML Enthusiast | Web Development Explorer
+B.Tech CSE Student | Exploring the world of Machine Learning 🚀
 
 
 # 💻 Tech Stack:
