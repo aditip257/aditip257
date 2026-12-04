@@ -1,5 +1,11 @@
 # 💫 About Me:
-B.Tech CSE Student | Exploring the world of Machine Learning 🚀
+👋 Hello! I'm a B.Tech Computer Science & AI student at ITM Skills University, Navi Mumbai, passionate about exploring emerging technologies.
+🤖 My primary interest lies in Machine Learning and Artificial Intelligence, with a curiosity to explore Generative AI, Deep Learning, NLP, Computer Vision, and AI-powered applications.
+🌐 I also enjoy exploring Web Development and learning how to build interactive, user-friendly digital experiences.
+📚 Currently, I'm focused on strengthening my programming fundamentals, developing technical skills, exploring AI technologies, and improving my problem-solving abilities.
+🚀 I'm always eager to learn, experiment with new technologies, gain practical experience, and work on innovative projects.
+✨ Always curious. Always learning. Always building.
+📩 Open to learning opportunities, collaborations, and meaningful connections in the tech and AI ecosystem.
 
 
 # 💻 Tech Stack:
